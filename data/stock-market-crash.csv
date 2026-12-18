@@ -1,0 +1,11 @@
+ticker,name,last,change_pct
+SPX,S&P 500,6032.4,-1.8
+IXIC,Nasdaq,19872.4,-2.4
+DJI,Dow Jones,43512.2,-1.2
+VIX,VIX,15.8,3.0
+HSI,Hang Seng,23456.0,-1.5
+N225,Nikkei 225,40120.5,-0.9
+RUT,Russell 2000,2386.1,-2.8
+FTSE,FTSE 100,8412.3,-0.4
+DAX,DAX,21452.8,-0.7
+NDX,Nasdaq 100,21344.0,-2.1
