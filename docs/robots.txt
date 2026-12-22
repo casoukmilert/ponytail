@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://casoukmilert.github.io/stock-market-crash/sitemap.xml
+Sitemap: https://casoukmilert.github.io/ponytail/sitemap.xml

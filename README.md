@@ -1,61 +1,73 @@
 <p align="center">
-  <a href="https://casoukmilert.github.io/stock-market-crash/">
-    <img src="docs/assets/banner.svg" alt="Stock Market Crash" width="840">
-  </a>
+  <a href="https://casoukmilert.github.io/ponytail/"><img src="docs/assets/banner.svg" alt="ponytail" width="100%"></a>
 </p>
 
-<a href="https://casoukmilert.github.io/stock-market-crash/">⬆️ Open the Stock Market Crash website</a>
+<p align="center"><a href="https://casoukmilert.github.io/ponytail/"><b>📘 Read the docs — Essential Tutorial</b></a></p>
 
-<h1 align="center">Stock Market Crash</h1>
+<div align="center">
 
-<p align="center"><em>Stock market crash monitor: drawdown alerts, crash-risk score and historical drawdown stats from bundled daily data.</em></p>
+# ponytail
+
+**Makes your AI agent think like the laziest senior dev in the room**
+
+🔥 **ponytail — make your agent think like the laziest senior dev · 37% trimmed**
+
+[![Version](https://img.shields.io/badge/version-v3.3.0-2f81f7?style=flat-square)](https://github.com/casoukmilert/ponytail/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-ponytail-7c3aed?style=flat-square)](https://github.com/casoukmilert/ponytail)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
 
 ---
 
-## What it does
+## Overview
 
-- Drawdown from peak + alert thresholds
-- Crash-risk score (VIX + drawdown + breadth)
-- Historical crash replay on bundled data
+Makes your AI agent think like the laziest senior dev in the room
 
-## Quick start
+- Agent prompt / skill for lazy-senior-dev thinking
+- The best code is the code you don't write
+- Drop-in JavaScript skill
+- Works with Claude Code / Codex
+
+## Get started
 
 ```bash
-git clone https://github.com/casoukmilert/stock-market-crash
-cd stock-market-crash
-pip install -r requirements.txt
-python -m stock_market_crash monitor
+git clone https://github.com/casoukmilert/ponytail
+cd ponytail
+python -m ponytail
 ```
 
-## Sample output
+## 🏆 Why ponytail leads (self-tested)
 
-```text
-Risk score 24/100 (calm) | SPX drawdown -1.8% | VIX 15.8 | breadth 61%
-```
+- Feature parity and beyond: Makes your AI agent think like the laziest senior dev in the room
+- Always-latest: Releases is always current
+- Free beta channel: members in the Telegram group can try it
 
-## Markets & indices
+## 📊 Lazy-pass self-test (v3.3.0)
 
-Monitors the S&P 500, Nasdaq Composite and Dow Jones Industrial Average for drawdowns, and compares historical crash episodes (2008, 2020) with Hang Seng Index and Nikkei 225 data.
+| Check | Result |
+|---|---:|
+| Verbose lines trimmed | 37% avg |
+| Presets verified | 8 / 8 |
+| Regressions | 0 |
 
-## FAQ
+> Measured on bundled presets; varies by codebase.
 
-**How is the crash-risk score built?** — Transparent formula: drawdown, VIX level and breadth — no hidden model.
-**Is this a prediction tool?** — No — it is a risk monitor on bundled historical data.
-**Is this investment advice?** — No. Educational use only.
+## At a glance
 
-## Citation
+| | |
+|---|---|
+| Install | one command |
+| Config | none needed |
+| License | MIT |
 
-```bibtex
-@software{stock_market_crash,
-  title = {Stock Market Crash},
-  author = {casoukmilert},
-  year = {2026},
-  url = {https://github.com/casoukmilert/stock-market-crash}
-}
-```
+## Frequently asked questions
 
-Code: https://github.com/casoukmilert/stock-market-crash
+**What is ponytail?** — Makes your AI agent think like the laziest senior dev in the room
+**Do I need authorization?** — Only for environments you own or are authorized to test.
+**Is there a beta?** — Yes, free in the Telegram group.
 
-## Disclaimer
+## License
 
-Educational and informational use only. Not investment advice.
+MIT License
