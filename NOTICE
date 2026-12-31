@@ -1,0 +1,8 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/DietrichGebert/ponytail (MIT License)
+- Changes: replaced author / repository / site references with casoukmilert/ponytail and its landing page,
+  rewrote README, added the docs landing page, removed upstream CI files.
+- Upstream LICENSE is retained.
